@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIRSOFT // ZERO — Blueberry Interactive</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/epic-store.css">
+</head>
+<body>
+
+    <header class="epic-topbar">
+        <div class="topbar-left">
+            <a href="index.html" class="store-brand">
+                <img src="Images/logo.png.png" alt="Blueberry" width="24" height="24" style="border-radius: 6px;">
+                BLUEBERRY
+            </a>
+            <a href="index.html" class="top-link active">Game</a>
+            <a href="pages/roadmap.html" class="top-link">Roadmap</a>
+            <a href="pages/support.html" class="top-link">Support</a>
+            <a href="pages/studio.html" class="top-link">Studio</a>
+        </div>
+        <div class="topbar-right">
+            <a href="pages/account.html" class="top-link" id="nav-user-text">Blueberry ID</a>
+            <a href="https://itch.io" target="_blank" class="btn-epic-blue">Download Alpha</a>
+        </div>
+    </header>
+
+    <main class="store-showcase" style="margin-top: 34px;">
+        <section id="hero-banner" class="featured-banner">
+            <span id="banner-tag" class="banner-tag">PRE-ALPHA v0.1 // GODOT 4</span>
+            <h1 id="banner-title">AIRSOFT // ZERO</h1>
+            <p id="banner-desc">
+                Tactical 6mm airsoft combat where sound is a weapon. Lean tight angles, tune your replica, call your hits, and control CQB arenas from silent flanks to speedsoft pushes.
+            </p>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a id="banner-btn" href="https://itch.io" target="_blank" class="banner-cta">Play Free Alpha</a>
+                <a href="pages/roadmap.html" class="btn-epic-glass" style="border-radius: 8px; padding: 12px 20px;">View Roadmap</a>
+            </div>
+        </section>
+
+        <aside class="side-rail">
+            <button class="rail-item active" onclick="switchSpotlight(0, this)">
+                <div class="rail-thumb"></div>
+                <span>AIRSOFT // ZERO<br><small style="color:#888; font-weight:500;">Overview</small></span>
+            </button>
+            <button class="rail-item" onclick="switchSpotlight(1, this)">
+                <div class="rail-thumb" style="background: linear-gradient(135deg, #10b981, #059669);"></div>
+                <span>Acoustic Stealth<br><small style="color:#888; font-weight:500;">4m–35m Sound</small></span>
+            </button>
+            <button class="rail-item" onclick="switchSpotlight(2, this)">
+                <div class="rail-thumb" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9);"></div>
+                <span>Tactical Leaning<br><small style="color:#888; font-weight:500;">CQB &amp; Hop-Up</small></span>
+            </button>
+            <button class="rail-item" onclick="switchSpotlight(3, this)">
+                <div class="rail-thumb" style="background: linear-gradient(135deg, #f59e0b, #d97706);"></div>
+                <span>Hit &amp; Medic Rules<br><small style="color:#888; font-weight:500;">10s Tap-In</small></span>
+            </button>
+        </aside>
+    </main>
+
+    <footer class="epic-footer">
+        <div class="container footer-inner">
+            <span>© 2026 BLUEBERRY INTERACTIVE. ALL RIGHTS RESERVED.</span>
+            <span>ENGINEERED BY BENJAMIN</span>
+        </div>
+    </footer>
+
+    <script src="js/audio.js"></script>
+    <script src="js/store-rail.js"></script>
+</body>
+</html>

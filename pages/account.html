@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blueberry ID — Operator Profile</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/epic-store.css">
+    <link rel="stylesheet" href="../css/pages-polish.css">
+</head>
+<body>
+
+    <header class="epic-topbar">
+        <div class="topbar-left">
+            <a href="../index.html" class="store-brand">
+                <img src="../Images/logo.png.png" alt="Blueberry" width="24" height="24" style="border-radius: 6px;">
+                BLUEBERRY
+            </a>
+            <a href="../index.html" class="top-link">Game</a>
+            <a href="roadmap.html" class="top-link">Roadmap</a>
+            <a href="support.html" class="top-link">Support</a>
+            <a href="studio.html" class="top-link">Studio</a>
+        </div>
+        <div class="topbar-right">
+            <a href="account.html" class="top-link active" id="nav-user-text">Blueberry ID</a>
+            <a href="https://itch.io" target="_blank" class="btn-epic-blue">Download Alpha</a>
+        </div>
+    </header>
+
+    <main class="container" style="max-width: 480px; margin: 48px auto;">
+        <div class="polish-card featured" style="padding: 32px;">
+            <span class="banner-tag">BLUEBERRY ID // OPERATOR DOSSIER</span>
+            <h2 id="auth-heading" style="margin: 8px 0 16px;">CREATE OPERATOR ID</h2>
+
+            <form id="login-form" onsubmit="handleSaveProfile(event)">
+                <label style="font-size: 0.72rem; color: #a0a0ab; font-weight: 700;">CALLSIGN / USERNAME</label>
+                <input id="callsign-input" type="text" required placeholder="e.g. GhostZero"
+                    style="width: 100%; padding: 11px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.12); background: #0e1015; color: #fff; margin: 6px 0 14px;">
+
+                <label style="font-size: 0.72rem; color: #a0a0ab; font-weight: 700;">EMAIL ADDRESS</label>
+                <input id="email-input" type="email" required placeholder="you@gmail.com"
+                    style="width: 100%; padding: 11px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.12); background: #0e1015; color: #fff; margin: 6px 0 14px;">
+
+                <label style="font-size: 0.72rem; color: #a0a0ab; font-weight: 700;">PREFERRED PLAYSTYLE</label>
+                <select id="style-input" style="width: 100%; padding: 11px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.12); background: #0e1015; color: #fff; margin: 6px 0 18px;">
+                    <option value="Ghost Flanker (Stealth)">Ghost Flanker (Stealth)</option>
+                    <option value="CQB Breacher (Tactical)">CQB Breacher (Tactical)</option>
+                    <option value="Speedsofter (Aggressive)">Speedsofter (Aggressive)</option>
+                </select>
+
+                <button type="submit" class="btn-epic-blue" style="width: 100%; border: none; padding: 12px; cursor: pointer;">
+                    Save Profile &amp; Join Alpha
+                </button>
+            </form>
+
+            <div id="signed-in-panel" style="display: none;">
+                <div style="background: rgba(14, 16, 21, 0.75); border: 1px solid rgba(38, 187, 255, 0.35); padding: 18px; border-radius: 10px; margin-bottom: 18px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.7rem; color: #4ade80; font-weight: 700;">● ALPHA PLAYTEST QUEUED</span>
+                        <span style="font-size: 0.7rem; color: #26bbff; font-weight: 700;">v0.1 ACCESS</span>
+                    </div>
+                    <div id="active-callsign" style="font-size: 1.3rem; font-weight: 800; margin-top: 6px;"></div>
+                    <div id="active-style" style="font-size: 0.85rem; color: #26bbff; margin-top: 2px;"></div>
+                    <div id="active-email" style="font-size: 0.8rem; color: #a0a0ab; margin-top: 6px;"></div>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button onclick="openEditProfile()" class="btn-epic-blue" style="flex: 1; border: none; padding: 11px; cursor: pointer;">Edit Profile</button>
+                    <button onclick="handleSignOut()" class="btn-epic-glass" style="flex: 1; padding: 11px; border-radius: 6px; cursor: pointer;">Sign Out</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/audio.js"></script>
+    <script src="../js/account-auth.js"></script>
+</body>
+</html>

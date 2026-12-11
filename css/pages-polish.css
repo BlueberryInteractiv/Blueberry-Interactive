@@ -1,0 +1,77 @@
+/* Sub-page Polish & Interactive Cards */
+.polish-card {
+    background: #14161d;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    padding: 26px;
+    transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.polish-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(38, 187, 255, 0.45);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.polish-card.featured {
+    background: linear-gradient(155deg, rgba(38, 187, 255, 0.14) 0%, #14161d 65%);
+    border-color: rgba(38, 187, 255, 0.4);
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 99px;
+    overflow: hidden;
+    margin: 14px 0 6px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0074e4, #26bbff);
+    border-radius: 99px;
+    transition: width 0.4s ease;
+}
+
+.filter-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.filter-chip {
+    background: #181a22;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #a0a0ab;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-chip:hover, .filter-chip.active {
+    background: rgba(38, 187, 255, 0.16);
+    border-color: #26bbff;
+    color: #fff;
+}
+
+.perk-list {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.84rem;
+    color: #cbd5e1;
+}
+
+.perk-list li::before {
+    content: "✓ ";
+    color: #26bbff;
+    font-weight: 800;
+}

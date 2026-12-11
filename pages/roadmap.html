@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap — AIRSOFT // ZERO</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/epic-store.css">
+    <link rel="stylesheet" href="../css/pages-polish.css">
+</head>
+<body>
+
+    <header class="epic-topbar">
+        <div class="topbar-left">
+            <a href="../index.html" class="store-brand">
+                <img src="../Images/logo.png.png" alt="Blueberry" width="24" height="24" style="border-radius: 6px;">
+                BLUEBERRY
+            </a>
+            <a href="../index.html" class="top-link">Game</a>
+            <a href="roadmap.html" class="top-link active">Roadmap</a>
+            <a href="support.html" class="top-link">Support</a>
+            <a href="studio.html" class="top-link">Studio</a>
+        </div>
+        <div class="topbar-right">
+            <a href="account.html" class="top-link" id="nav-user-text">Blueberry ID</a>
+            <a href="https://itch.io" target="_blank" class="btn-epic-blue">Download Alpha</a>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 34px;">
+        <div class="featured-banner" style="min-height: 220px; margin-bottom: 26px;">
+            <span class="banner-tag">BUILD TRACKER // CURRENT: PRE-ALPHA v0.1</span>
+            <h1>DEVELOPMENT ROADMAP</h1>
+            <p>Overall v1.0 Launch Progress: <strong style="color:#fff;">25% Complete</strong> — Actively building core movement and 6mm ballistics in Godot 4.</p>
+            <div class="progress-track" style="max-width: 480px;"><div class="progress-fill" style="width: 25%;"></div></div>
+        </div>
+
+        <div class="filter-row">
+            <button class="filter-chip active" onclick="filterPhases('all', this)">All Phases (4)</button>
+            <button class="filter-chip" onclick="filterPhases('active', this)">In Progress</button>
+            <button class="filter-chip" onclick="filterPhases('upcoming', this)">Upcoming</button>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-bottom: 56px;">
+            <div class="polish-card featured phase-box" data-state="active">
+                <span class="banner-tag">PHASE 01 // IN PROGRESS (65%)</span>
+                <h3 style="margin: 8px 0;">MOVEMENT &amp; 6MM BBS</h3>
+                <ul class="perk-list">
+                    <li>R6-style Q/E tactical leaning</li>
+                    <li>6mm hop-up backspin physics</li>
+                    <li>Indoor CQB killhouse map</li>
+                </ul>
+            </div>
+            <div class="polish-card phase-box" data-state="upcoming">
+                <span class="banner-tag">PHASE 02 // NEXT UP</span>
+                <h3 style="margin: 8px 0;">ACOUSTICS &amp; HIT RULES</h3>
+                <ul class="perk-list">
+                    <li>CO2 vs. AEG sound radius</li>
+                    <li>Manual "HIT!" callout button</li>
+                    <li>10s teammate medic tap-in</li>
+                </ul>
+            </div>
+            <div class="polish-card phase-box" data-state="upcoming">
+                <span class="banner-tag">PHASE 03 // PLANNED</span>
+                <h3 style="margin: 8px 0;">CREATE-A-CLASS</h3>
+                <ul class="perk-list">
+                    <li>BO3-style custom loadout slots</li>
+                    <li>Foam suppressors &amp; tracer BBs</li>
+                    <li>In-game match credit shop</li>
+                </ul>
+            </div>
+            <div class="polish-card phase-box" data-state="upcoming">
+                <span class="banner-tag">PHASE 04 // PLANNED</span>
+                <h3 style="margin: 8px 0;">LOBBIES &amp; RANKED</h3>
+                <ul class="perk-list">
+                    <li>Playable firing range lobbies</li>
+                    <li>Competitive ranked ladder</li>
+                    <li>Referee tournament spectator</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="epic-footer">
+        <div class="container footer-inner">
+            <span>© 2026 BLUEBERRY INTERACTIVE. ALL RIGHTS RESERVED.</span>
+            <span>ENGINEERED BY BENJAMIN</span>
+        </div>
+    </footer>
+
+    <script src="../js/audio.js"></script>
+    <script src="../js/store-rail.js"></script>
+    <script>
+        function filterPhases(type, btn) {
+            if (typeof playTacticalSFX === 'function') playTacticalSFX('click');
+            document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.phase-box').forEach(box => {
+                box.style.display = (type === 'all' || box.dataset.state === type) ? 'block' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>
